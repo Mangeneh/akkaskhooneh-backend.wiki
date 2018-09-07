@@ -37,3 +37,24 @@
 | access    | string  |
 
 **Status code:** 201_Created
+
+# METHOD /auth/changepassword/
+
+###### TODO #1
+
+# METHOD /auth/editprofile/
+
+###### TODO #2
+
+
+# METHOD /auth/token/refresh/
+
+###### TODO #3
+
+# METHOD /auth/token/verify/
+
+###### TODO #4
+
+# METHOD /auth/checkemail/
+
+###### TODO #5
