@@ -1,0 +1,107 @@
+# METHOD /social/profile/\<str:username>/
+
+###### TODO #6
+
+# METHOD /social/profile/
+
+###### TODO #7
+
+# METHOD /social/change-pic/
+
+###### TODO #8
+
+# METHOD /social/pictures/
+
+###### TODO #9
+
+# METHOD /social/pictures/\<str:username>/
+
+###### TODO #10
+
+# METHOD /social/create-new-post/
+
+###### TODO #11
+
+# METHOD /social/boardsdetails/\<int:board_id>/
+
+###### TODO #12
+
+# METHOD /social/create-new-board/
+
+###### TODO #13
+
+# METHOD /social/boards/
+
+###### TODO #14
+
+# METHOD /social/boards/\<str:username>/
+
+###### TODO #15
+
+# METHOD /social/addnewposttoboard/
+
+###### TODO #16
+
+# METHOD /social/deletepostfromboard/
+
+###### TODO #17
+
+# METHOD /social/deleteboard/
+
+###### TODO #18
+
+# METHOD /social/post/\<int:id>/
+
+###### TODO #19
+
+# METHOD /social/search/user/
+
+###### TODO #20
+
+# METHOD /social/feed/
+
+###### TODO #21
+
+# METHOD /social/search/tags/
+
+###### TODO #22
+
+# METHOD /social/search/followers/\<str:username>/
+
+###### TODO #23
+
+# METHOD /social/search/following/\<str:username>/
+
+###### TODO #24
+
+# METHOD /social/followers/\<str:username>/
+
+###### TODO #25
+
+# METHOD /social/following/\<str:username>/
+
+###### TODO #26
+
+# METHOD /social/tophashtag/
+
+###### TODO #27
+
+# METHOD /social/request/
+
+###### TODO #28
+
+# METHOD /social/tag/\<int:tag_id>/
+
+###### TODO #29
+
+# METHOD /social/request/accept/
+
+###### TODO #30
+
+# METHOD /social/followrequest/
+
+###### TODO #31
+
+# METHOD /social/like/
+
+###### TODO #32
