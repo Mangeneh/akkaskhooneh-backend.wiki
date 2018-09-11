@@ -1,14 +1,50 @@
-# METHOD /social/profile/\<str:username>/
+# GET /social/profile/\<str:username>/
 
-###### TODO #6
+## Response
 
-# METHOD /social/profile/
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| username         | string |
+| fullname         | string |
+| bio              | string |
+| following        | int    |
+| followers        | int    |
+| email            | string |
+| profile_picture  | string |
+| following_status | int    |
 
-###### TODO #7
+**Status code:** 200_OK
 
-# METHOD /social/change-pic/
+# GET /social/profile/
 
-###### TODO #8
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| username         | string |
+| fullname         | string |
+| bio              | string |
+| following        | int    |
+| followers        | int    |
+| email            | string |
+| profile_picture  | string |
+| following_status | int    |
+
+**Status code:** 200_OK
+
+# POST /social/change-pic/
+
+## Request
+
+| parameter       | type |
+| --------------- | ---- |
+| profile_picture | file |
+
+## Response
+
+**Status code:** 200_OK
 
 # METHOD /social/pictures/
 
