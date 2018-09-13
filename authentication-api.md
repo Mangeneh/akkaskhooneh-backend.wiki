@@ -190,7 +190,7 @@ Noting.
 
 # POST /auth/change/status/
 
-This api use for switching beetween private or public saccount status.
+This api use for switching beetween private or public account status.
 
 ## Request
 
