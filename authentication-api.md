@@ -1,3 +1,8 @@
+# API info
+#### In all api if is_authenticated : true
+######request header:
+- **Authorization:** Bearer your_access_token
+
 # POST /auth/login/
 
 ## Request
@@ -6,6 +11,8 @@
 | --------- | :-----: | :------: |
 | email     | string  | yes      |
 | password  | string  | yes      |
+
+**is_authenticated:** false
 
 ## Response
 
@@ -29,6 +36,8 @@
 | bio          | string  | no       |
 | phone_number | integr  | no       |
 
+**is_authenticated:** false
+
 ## Response
 
 | parameter | type    |
@@ -38,23 +47,159 @@
 
 **Status code:** 201_Created
 
-# METHOD /auth/changepassword/
+# PUT /auth/changepassword/
 
-###### TODO #1
+## Request
 
-# METHOD /auth/editprofile/
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| old_password | string  | yes      |
+| new_password | string  | yes      |
 
-###### TODO #2
+**is_authenticated:** true
 
+## Response
 
-# METHOD /auth/token/refresh/
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
 
-###### TODO #3
+**Status code:** 200_OK
 
-# METHOD /auth/token/verify/
+# POST /auth/editprofile/
 
-###### TODO #4
+## Request
 
-# METHOD /auth/checkemail/
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| bio          | string  | no       |
+| fullname     | string  | no       |
 
-###### TODO #5
+**is_authenticated:** true
+
+## Response
+
+Noting.
+
+**Status code:** 200_OK
+
+# POST /auth/token/refresh/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| refresh      | string  | yes      |
+
+**is_authenticated:** false
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| access    | string  |
+
+**Status code:** 200_OK
+
+# POST /auth/token/verify/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| token        | string  | yes      |
+
+**is_authenticated:** false
+
+## Response
+
+Noting.
+
+**Status code:** 200_OK
+
+# POST /auth/checkemail/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| email        | string  | yes      |
+
+**is_authenticated:** false
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| message   | string  |
+
+**Status code:** 200_OK
+
+# POST /auth/forgotpassword/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| email        | string  | yes      |
+
+**is_authenticated:** false
+
+## Response
+
+Noting.
+
+**Status code:** 201_CREATED
+
+# POST /auth/forgotpassword/verify/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| token        | string  | yes      |
+
+**is_authenticated:** false
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**Status code:** 200_OK
+
+# POST /auth/forgotpassword/complete/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| token        | string  | yes      |
+| password     | string  | yes      |
+
+**is_authenticated:** false
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**Status code:** 200_OK
+
+# POST /auth/change/status/
+
+This api use for switching beetween private or public saccount status.
+
+## Request
+
+Noting.
+
+**is_authenticated:** true
+
+## Response
+
+Noting.
+
+**Status code:** 200_OK
