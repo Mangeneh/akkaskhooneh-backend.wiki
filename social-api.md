@@ -432,7 +432,7 @@
 
 # METHOD /social/followers/\<str:username>/
 
-###### TODO #25## Request
+## Request
 
 | parameter    | type    | required |
 | ---------    | :-----: | :------: |
