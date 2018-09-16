@@ -297,10 +297,10 @@
 | is_liked         | bool     |
 | likes_count      | int      |
 | comments_count   | int      |
-| tags_list        | list_tag |
+| tags_list        | list     |
 | profile_picture  | string   |
 | owner_username   | string   |
-| time             | time     |
+| time             | string   |
 
 **is_authenticated:** true
 
@@ -357,7 +357,7 @@
 | comments_count   | int      |
 | profile_picture  | string   |
 | owner_username   | string   |
-| time             | time     |
+| time             | string   |
 
 **is_authenticated:** true
 
