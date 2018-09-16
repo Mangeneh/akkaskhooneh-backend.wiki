@@ -474,9 +474,31 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/tophashtag/
+# GET /social/tophashtag/
 
-###### TODO #27
+## Request
+
+Noting.
+
+**is_authenticated:** true
+
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| total_pages      | integer |
+| count            | integer |
+| results          | list    |
+
+### results list:
+
+| parameter        | type    |
+| ---------------- | ------- |
+| tag_id           | integer |
+| tag_name         | string  |
+| picture          | string  |
+
+**Status code:** 200_OK
 
 # POST /social/request/
 
