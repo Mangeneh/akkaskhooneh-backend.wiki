@@ -135,9 +135,23 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/create-new-board/
+# POST /social/create-new-board/
 
-###### TODO #13
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| name         | string  | yes      |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| id        | int     |
+
+**is_authenticated:** true
+
+**Status code:** 201_Created
 
 # METHOD /social/boards/
 
