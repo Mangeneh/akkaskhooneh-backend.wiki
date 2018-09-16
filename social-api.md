@@ -642,3 +642,34 @@
 
 **Status code:** 200_OK
 
+# GET /social/notification/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type   |
+| ---------------- | ------ |
+| subject_user     | string |
+| notif_type       | int    |
+| profile_picture  | string |
+| time             | string |
+| data             | json   |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
+
