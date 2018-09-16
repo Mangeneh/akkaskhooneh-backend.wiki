@@ -522,7 +522,7 @@
 
 | parameter    | type    | required |
 | ---------    | :-----: | :------: |
-| request_id   | integer | yes      |
+| username     | string  | yes      |
 | accept       | boolean | yes      |
 
 **is_authenticated:** true
