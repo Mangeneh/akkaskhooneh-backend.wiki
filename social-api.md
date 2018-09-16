@@ -165,10 +165,12 @@
 
 ### Results list
 
-| parameter        | type   |
-| ---------------- | ------ |
-| id               | int    |
-| post_picture     | string |
+| parameter | type      |
+| --------- | --------- |
+| id        | int       |
+| name      | string    |
+| count     | int       |
+| last_pics | list_file |
 
 **is_authenticated:** true
 
