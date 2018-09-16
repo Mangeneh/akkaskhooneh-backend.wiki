@@ -97,7 +97,7 @@
 | ---------    | :-----: | :------: |
 | picture      | file    | yes      |
 | caption      | string  | no       |
-| tag_list    | list    | no       |
+| tag_list     | list    | no       |
 
 **is_authenticated:** true
 
@@ -109,9 +109,26 @@
 
 **Status code:** 201_Created
 
-# METHOD /social/boardsdetails/\<int:board_id>/
+# GET /social/boardsdetails/\<int:board_id>/
 
-###### TODO #12
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| post_picture     | string |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/create-new-board/
 
