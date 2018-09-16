@@ -544,7 +544,7 @@ Noting.
 
 | parameter    | type    | required |
 | ---------    | :-----: | :------: |
-| request_id   | integer | yes      |
+| username     | string  | yes      |
 | accept       | boolean | yes      |
 
 **is_authenticated:** true
@@ -627,3 +627,71 @@ Noting.
 **is_authenticated:** true
 
 **Status code:** 200_OK
+
+# POST /social/request/delete/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| username     | string  | yes      |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
+# POST /social/unfollow/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| username     | string  | yes      |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
+# GET /social/notification/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type   |
+| ---------------- | ------ |
+| subject_user     | string |
+| notif_type       | int    |
+| profile_picture  | string |
+| time             | string |
+| data             | json   |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
+
