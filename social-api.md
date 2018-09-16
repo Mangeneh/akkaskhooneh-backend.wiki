@@ -49,6 +49,8 @@
 
 # GET /social/pictures/
 
+## Response
+
 | parameter        | type   |
 | ---------------- | ------ |
 | count            | int    |
@@ -66,8 +68,9 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/pictures/\<str:username>/
+# GET /social/pictures/\<str:username>/
 
+## Response
 
 | parameter        | type   |
 | ---------------- | ------ |
