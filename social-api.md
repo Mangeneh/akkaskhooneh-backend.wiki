@@ -38,9 +38,10 @@
 
 ## Request
 
-| parameter       | type |
-| --------------- | ---- |
-| profile_picture | file |
+
+| parameter      | type    | required |
+| ---------------| :-----: | :------: |
+| profile_picture| string  | yes      |
 
 ## Response
 
