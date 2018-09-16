@@ -41,7 +41,7 @@
 
 | parameter      | type    | required |
 | ---------------| :-----: | :------: |
-| profile_picture| string  | yes      |
+| profile_picture| file  | yes      |
 
 ## Response
 
