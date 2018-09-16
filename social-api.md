@@ -556,3 +556,22 @@
 | liked     | boolian |
 
 **Status code:** 200_OK
+
+# POST /social/comment/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| post_id      | integer | yes      |
+| content      | string  | no       |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**is_authenticated:** true
+
+**Status code:** 201_CREATED
