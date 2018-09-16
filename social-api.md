@@ -502,7 +502,32 @@ Noting.
 
 # POST /social/request/
 
-###### TODO #28
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter                  | type      |
+| -------------------------- | --------- |
+| id                         | int       |
+| requester_username         | string    |
+| requester_username_picture | string    |
+| request_time               | string    |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # GET /social/tag/\<int:tag_id>/
 
