@@ -243,7 +243,7 @@
 
 | parameter    | type    | required |
 | ---------    | :-----: | :------: |
-| board_id      | int     | yes      |
+| board_id     | int     | yes      |
 
 ## Response
 
@@ -276,9 +276,28 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/search/user/
+# GET /social/search/user/
 
-###### TODO #20
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+| search       | string  | no      |
+
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| username         | string  |
+| is_private       | bool    |
+| profile_picture  | string  |
+| fullname         | string  |
+| following_status | int     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/feed/
 
