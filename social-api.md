@@ -176,9 +176,28 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/boards/\<str:username>/
+# GET /social/boards/\<str:username>/
 
-###### TODO #15
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter | type      |
+| --------- | --------- |
+| id        | int       |
+| name      | string    |
+| count     | int       |
+| last_pics | list_file |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/addnewposttoboard/
 
