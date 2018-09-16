@@ -89,9 +89,25 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/create-new-post/
+# POST /social/create-new-post/
 
-###### TODO #11
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| picture      | file    | yes      |
+| caption      | string  | no       |
+| tag_list    | list    | no       |
+
+**is_authenticated:** true
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**Status code:** 201_Created
 
 # METHOD /social/boardsdetails/\<int:board_id>/
 
