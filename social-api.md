@@ -218,9 +218,24 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/deletepostfromboard/
+# POST /social/deletepostfromboard/
 
-###### TODO #17
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| post_id      | int     | yes      |
+| board_id     | int     | yes      |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/deleteboard/
 
