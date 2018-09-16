@@ -153,9 +153,26 @@
 
 **Status code:** 201_Created
 
-# METHOD /social/boards/
+# GET /social/boards/
 
-###### TODO #14
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| post_picture     | string |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/boards/\<str:username>/
 
