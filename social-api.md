@@ -363,9 +363,26 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/search/tags/
+# GET /social/search/tags/
 
-###### TODO #22
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+| search       | string  | no       |
+
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| tag_id           | string  |
+| tag_name         | string  |
+| profile          | file    |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/search/followers/\<str:username>/
 
