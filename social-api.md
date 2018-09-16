@@ -68,7 +68,23 @@
 
 # METHOD /social/pictures/\<str:username>/
 
-###### TODO #10
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+**Results list**
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| post_picture     | string |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/create-new-post/
 
