@@ -231,15 +231,29 @@
 
 | parameter | type    |
 | --------- | ------- |
-| details   | string     |
+| details   | string  |
 
 **is_authenticated:** true
 
 **Status code:** 200_OK
 
-# METHOD /social/deleteboard/
+# POST /social/deleteboard/
 
-###### TODO #18
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| board_id      | int     | yes      |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/post/\<int:id>/
 
