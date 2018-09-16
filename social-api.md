@@ -575,3 +575,33 @@
 **is_authenticated:** true
 
 **Status code:** 201_CREATED
+
+# GET /social/comment/\<int:post_id>/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| profile_picture  | string |
+| username         | string |
+| comment          | string |
+| time             | string |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
