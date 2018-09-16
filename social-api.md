@@ -623,3 +623,22 @@
 **is_authenticated:** true
 
 **Status code:** 200_OK
+
+# POST /social/unfollow/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| username     | string  | yes      |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
