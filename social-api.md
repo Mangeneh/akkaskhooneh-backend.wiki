@@ -78,7 +78,7 @@
 | total_pages      | int    |
 | results          | list   |
 
-###Results list
+### Results list
 
 | parameter        | type   |
 | ---------------- | ------ |
