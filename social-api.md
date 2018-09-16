@@ -14,6 +14,8 @@
 | profile_picture  | string |
 | following_status | int    |
 
+**is_authenticated:** true
+
 **Status code:** 200_OK
 
 # GET /social/profile/
@@ -32,18 +34,21 @@
 | profile_picture  | string |
 | following_status | int    |
 
+**is_authenticated:** true
+
 **Status code:** 200_OK
 
 # POST /social/change-pic/
 
 ## Request
 
-
 | parameter      | type    | required |
 | ---------------| :-----: | :------: |
 | profile_picture| file  | yes      |
 
 ## Response
+
+**is_authenticated:** true
 
 **Status code:** 200_OK
 
@@ -99,13 +104,13 @@
 | caption      | string  | no       |
 | tag_list     | list    | no       |
 
-**is_authenticated:** true
-
 ## Response
 
 | parameter | type    |
 | --------- | ------- |
 | details   | string  |
+
+**is_authenticated:** true
 
 **Status code:** 201_Created
 
