@@ -47,9 +47,24 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/pictures/
+# GET /social/pictures/
 
-###### TODO #9
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+**list**
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| post_picture     | string |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/pictures/\<str:username>/
 
