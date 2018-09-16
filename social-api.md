@@ -55,7 +55,7 @@
 | total_pages      | int    |
 | results          | list   |
 
-**list**
+**results list**
 
 | parameter        | type   |
 | ---------------- | ------ |
