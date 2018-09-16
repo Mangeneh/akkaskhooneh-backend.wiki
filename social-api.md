@@ -297,10 +297,10 @@
 | is_liked         | bool     |
 | likes_count      | int      |
 | comments_count   | int      |
-| tags_list        | list_tag |
+| tags_list        | list     |
 | profile_picture  | string   |
 | owner_username   | string   |
-| time             | time     |
+| time             | string   |
 
 **is_authenticated:** true
 
@@ -357,7 +357,7 @@
 | comments_count   | int      |
 | profile_picture  | string   |
 | owner_username   | string   |
-| time             | time     |
+| time             | string   |
 
 **is_authenticated:** true
 
@@ -554,5 +554,54 @@
 | parameter | type    |
 | --------- | ------- |
 | liked     | boolian |
+
+**Status code:** 200_OK
+
+# POST /social/comment/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| post_id      | integer | yes      |
+| content      | string  | no       |
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| details   | string  |
+
+**is_authenticated:** true
+
+**Status code:** 201_CREATED
+
+# GET /social/comment/\<int:post_id>/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type   |
+| ---------------- | ------ |
+| id               | int    |
+| profile_picture  | string |
+| username         | string |
+| comment          | string |
+| time             | string |
+
+**is_authenticated:** true
 
 **Status code:** 200_OK
