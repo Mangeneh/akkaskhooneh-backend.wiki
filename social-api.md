@@ -54,6 +54,12 @@
 
 # GET /social/pictures/
 
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
 ## Response
 
 | parameter        | type   |
@@ -74,6 +80,12 @@
 **Status code:** 200_OK
 
 # GET /social/pictures/\<str:username>/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
 
 ## Response
 
@@ -116,6 +128,12 @@
 
 # GET /social/boardsdetails/\<int:board_id>/
 
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
 ## Response
 
 | parameter        | type   |
@@ -155,6 +173,12 @@
 
 # GET /social/boards/
 
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
 ## Response
 
 | parameter        | type   |
@@ -177,6 +201,12 @@
 **Status code:** 200_OK
 
 # GET /social/boards/\<str:username>/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
 
 ## Response
 
@@ -283,7 +313,7 @@
 | parameter    | type    | required |
 | ---------    | :-----: | :------: |
 | page         | int     | no       |
-| search       | string  | no      |
+| search       | string  | no       |
 
 ## Response
 
