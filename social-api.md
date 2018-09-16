@@ -255,9 +255,26 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/post/\<int:id>/
+# GET /social/post/\<int:id>/
 
-###### TODO #19
+## Response
+
+| parameter        | type     |
+| ---------------- | -------- |
+| id               | int      |
+| post_picture     | string   |
+| caption          | string   |
+| is_liked         | bool     |
+| likes_count      | int      |
+| comments_count   | int      |
+| tags_list        | list_tag |
+| profile_picture  | string   |
+| owner_username   | string   |
+| time             | time     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/search/user/
 
