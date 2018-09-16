@@ -122,22 +122,81 @@
 
 ###### TODO #27
 
-# METHOD /social/request/
+# POST /social/request/
 
 ###### TODO #28
 
-# METHOD /social/tag/\<int:tag_id>/
+# GET /social/tag/\<int:tag_id>/
 
-###### TODO #29
+## Request
 
-# METHOD /social/request/accept/
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | integer | no       |
 
-###### TODO #30
+**is_authenticated:** true
+
+## Response
+
+| parameter   | type    |
+| ----------- | ------- |
+| count       | integer |
+| total_pages | integer |
+| results     | list    |
+
+### Results list:
+
+| parameter       | type    |
+| --------------- | ------- |
+| id              | integer |
+| owner_username  | string  |
+| profile_picture | string  |
+| post_picture    | string  |
+| caption         | string  |
+| likes_count     | integer |
+| comments_count  | integer |
+| time            | string  |
+| is_liked        | boolean |
+
+**Status code:** 200_OK
+
+# POST /social/request/accept/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| request_id   | integer | yes      |
+| accept       | boolean | yes      |
+
+**is_authenticated:** true
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| liked     | boolean |
+
+**Status code:** 200_OK
 
 # METHOD /social/followrequest/
 
 ###### TODO #31
 
-# METHOD /social/like/
+# POST /social/like/
 
-###### TODO #32
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| post_id      | integer | yes       |
+
+**is_authenticated:** true
+
+## Response
+
+| parameter | type    |
+| --------- | ------- |
+| liked     | boolian |
+
+**Status code:** 200_OK
