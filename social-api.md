@@ -384,21 +384,95 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/search/followers/\<str:username>/
+# GET /social/search/followers/\<str:username>/
 
-###### TODO #23
+## Request
 
-# METHOD /social/search/following/\<str:username>/
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+| search       | string  | no       |
 
-###### TODO #24
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| username         | string  |
+| is_private       | bool    |
+| profile_picture  | string  |
+| fullname         | string  |
+| following_status | int     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
+# GET /social/search/following/\<str:username>/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+| search       | string  | no       |
+
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| username         | string  |
+| is_private       | bool    |
+| profile_picture  | string  |
+| fullname         | string  |
+| following_status | int     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/followers/\<str:username>/
 
-###### TODO #25
+###### TODO #25## Request
 
-# METHOD /social/following/\<str:username>/
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
 
-###### TODO #26
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| username         | string  |
+| is_private       | bool    |
+| profile_picture  | string  |
+| fullname         | string  |
+| following_status | int     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
+
+# GET /social/following/\<str:username>/
+
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type    |
+| ---------------- | ------- |
+| username         | string  |
+| is_private       | bool    |
+| profile_picture  | string  |
+| fullname         | string  |
+| following_status | int     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/tophashtag/
 
