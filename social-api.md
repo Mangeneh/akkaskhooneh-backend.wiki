@@ -329,9 +329,39 @@
 
 **Status code:** 200_OK
 
-# METHOD /social/feed/
+# GET /social/feed/
 
-###### TODO #21
+## Request
+
+| parameter    | type    | required |
+| ---------    | :-----: | :------: |
+| page         | int     | no       |
+
+## Response
+
+| parameter        | type   |
+| ---------------- | ------ |
+| count            | int    |
+| total_pages      | int    |
+| results          | list   |
+
+### Results list
+
+| parameter        | type     |
+| ---------------- | -------- |
+| id               | int      |
+| post_picture     | string   |
+| caption          | string   |
+| is_liked         | bool     |
+| likes_count      | int      |
+| comments_count   | int      |
+| profile_picture  | string   |
+| owner_username   | string   |
+| time             | time     |
+
+**is_authenticated:** true
+
+**Status code:** 200_OK
 
 # METHOD /social/search/tags/
 
